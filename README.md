@@ -1,26 +1,32 @@
-# LongCat-Video
+﻿# LongCat-Video
 
-[![LongCat-Video — vídeo longo aberto](guia/assets/banner.jpg)](https://inematds.github.io/LongCat-Video/guia/)
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-## O que é
+[![LongCat-Video â€” vÃ­deo longo aberto](guia/assets/banner.jpg)](https://inematds.github.io/LongCat-Video/guia/)
 
-O LongCat-Video é um modelo de inteligência artificial que cria vídeos, publicado de graça pela Meituan, uma grande empresa chinesa de tecnologia. Você descreve uma cena em texto, ou entrega uma imagem ou o começo de um vídeo, e ele gera a continuação em 720p a 30 quadros por segundo, inclusive vídeos de vários minutos. A versão Avatar recebe uma foto e um áudio e faz a pessoa falar com a boca sincronizada. Serve para quem produz vídeo e quer rodar tudo no próprio servidor, sem pagar por crédito. Precisa de uma placa de vídeo NVIDIA grande e de 80 a 160 GB de disco para os modelos.
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-## 📖 Guia de uso
+## O que Ã©
+
+O LongCat-Video Ã© um modelo de inteligÃªncia artificial que cria vÃ­deos, publicado de graÃ§a pela Meituan, uma grande empresa chinesa de tecnologia. VocÃª descreve uma cena em texto, ou entrega uma imagem ou o comeÃ§o de um vÃ­deo, e ele gera a continuaÃ§Ã£o em 720p a 30 quadros por segundo, inclusive vÃ­deos de vÃ¡rios minutos. A versÃ£o Avatar recebe uma foto e um Ã¡udio e faz a pessoa falar com a boca sincronizada. Serve para quem produz vÃ­deo e quer rodar tudo no prÃ³prio servidor, sem pagar por crÃ©dito. Precisa de uma placa de vÃ­deo NVIDIA grande e de 80 a 160 GB de disco para os modelos.
+
+## ðŸ“– Guia de uso
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/LongCat-Video/guia/**
 
 ## Em poucas linhas
 
-- **13,6 bilhões de parâmetros**, um modelo só para texto → vídeo, imagem → vídeo e continuação de vídeo.
-- **Vídeo de minutos** sem perder cor nem qualidade (treinado continuando vídeos).
-- **720p a 30 fps**: rascunho em 480p, refinamento por LoRA, atenção esparsa por blocos e 16 passos em vez de 50+.
-- **LongCat-Video-Avatar 1.5** (21/05/2026): foto + áudio viram pessoa falando, sincronia pelo Whisper-Large, 8 passos, modo int8.
-- **Licença MIT** no código e nos pesos.
+- **13,6 bilhÃµes de parÃ¢metros**, um modelo sÃ³ para texto â†’ vÃ­deo, imagem â†’ vÃ­deo e continuaÃ§Ã£o de vÃ­deo.
+- **VÃ­deo de minutos** sem perder cor nem qualidade (treinado continuando vÃ­deos).
+- **720p a 30 fps**: rascunho em 480p, refinamento por LoRA, atenÃ§Ã£o esparsa por blocos e 16 passos em vez de 50+.
+- **LongCat-Video-Avatar 1.5** (21/05/2026): foto + Ã¡udio viram pessoa falando, sincronia pelo Whisper-Large, 8 passos, modo int8.
+- **LicenÃ§a MIT** no cÃ³digo e nos pesos.
 
-## Início rápido
+## InÃ­cio rÃ¡pido
 
 ```bash
 git clone https://github.com/inematds/LongCat-Video.git && cd LongCat-Video
@@ -34,4 +40,11 @@ torchrun run_demo_text_to_video.py --checkpoint_dir=./weights/LongCat-Video --en
 
 ## Origem
 
-Espelho de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licença MIT), com guia do [INEMA.CLUB](https://inema.club). O README original está em [README.upstream.md](README.upstream.md). Relatórios técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) e [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).
+Espelho de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licenÃ§a MIT), com guia do [INEMA.CLUB](https://inema.club). O README original estÃ¡ em [README.upstream.md](README.upstream.md). RelatÃ³rios tÃ©cnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) e [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).
+
+---
+
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
