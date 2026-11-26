@@ -1,6 +1,6 @@
 # LongCat-Video
 
-[![LongCat-Video — video largo abierto](guia/assets/banner-es.jpg)](https://inematds.github.io/LongCat-Video/guia/es/)
+[![LongCat-Video — video largo abierto](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ LongCat-Video es un modelo de inteligencia artificial que crea videos, publicado
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/LongCat-Video/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## En pocas líneas
 
@@ -23,7 +23,7 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/LongCat-Vid
 ## Inicio rápido
 
 ```bash
-git clone https://github.com/inematds/LongCat-Video.git && cd LongCat-Video
+git clone https://github.com/linnoff88-dev/LongCat-Video.git && cd LongCat-Video
 conda create -n longcat-video python=3.10 && conda activate longcat-video
 pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 pip install ninja psutil packaging flash_attn==2.7.4.post1
@@ -34,4 +34,4 @@ torchrun run_demo_text_to_video.py --checkpoint_dir=./weights/LongCat-Video --en
 
 ## Origen
 
-Espejo de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licencia MIT), con guía de [INEMA.CLUB](https://inema.club). El README original está en [README.upstream.md](README.upstream.md). Informes técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) y [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).
+Espejo de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licencia MIT), con guía de [ARCKHÉ AI](https://ARCKHÉ AI). El README original está en [README.upstream.md](README.upstream.md). Informes técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) y [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LongCat-Video — video largo y avatar con IA abierta</title>
 <meta name="description" content="Guía de LongCat-Video, modelo abierto de Meituan (13,6B, licencia MIT): texto, imagen y continuación de video en 720p a 30 fps, videos de varios minutos y el LongCat-Video-Avatar 1.5, avatar hablante a partir de audio.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/LongCat-Video/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/LongCat-Video/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/LongCat-Video/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -107,9 +107,9 @@
   <a class="brand" href="#top"><span class="emoji">🎞️</span> LongCat-Video</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -118,7 +118,7 @@
     <a class="sec" href="#avatar">Avatar</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/LongCat-Video" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/LongCat-Video" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,7 +131,7 @@
       <p class="lead">Un texto, una imagen o un video tuyo se convierten en escenas en 720p a 30 fps. Y la versión Avatar hace hablar a una persona a partir de un audio.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/inematds/LongCat-Video" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/LongCat-Video" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-es.jpg" alt="Banner de LongCat-Video: video largo abierto — texto, imagen y avatar se convierten en video de minutos"></figure>
@@ -146,7 +146,7 @@
 <section id="oque"><div class="wrap">
   <span class="chip">Qué es</span>
   <h2>Un modelo, tres maneras de empezar el video</h2>
-  <p class="sub">Projeto de <a href="https://github.com/meituan-longcat/LongCat-Video" target="_blank" rel="noopener">meituan-longcat/LongCat-Video</a> (licencia MIT en el código y en los pesos), espejado por INEMA con esta guía. Lanzado el 25/10/2025; la versión Avatar 1.5 salió el 21/05/2026.</p>
+  <p class="sub">Projeto de <a href="https://github.com/meituan-longcat/LongCat-Video" target="_blank" rel="noopener">meituan-longcat/LongCat-Video</a> (licencia MIT en el código y en los pesos), espejado por ARCKHÉ con esta guía. Lanzado el 25/10/2025; la versión Avatar 1.5 salió el 21/05/2026.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Funciones de LongCat-Video: texto a video, imagen a video, continuación, avatar con audio, 720p a 30 fps y licencia MIT" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧩 Todo en un solo modelo</h3><p>Texto a video, imagen a video y continuación de video salen del mismo modelo de 13,6 mil millones de parámetros. Cambia solo cuántos cuadros entregas al comienzo: ninguno, uno o varios.</p></div>
@@ -212,7 +212,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Clona y crea el entorno</h3>
     <p>Ajusta la versión de PyTorch a tu CUDA.</p>
-<pre><span class="k">git clone</span> https://github.com/inematds/LongCat-Video.git
+<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/LongCat-Video.git
 <span class="k">cd</span> LongCat-Video
 <span class="k">conda create</span> -n longcat-video python=3.10
 <span class="k">conda activate</span> longcat-video
@@ -289,12 +289,12 @@
   </div>
 </div></section>
 
-<section id="inema"><div class="wrap">
-  <span class="chip">En INEMA</span>
+<section id="ARCKHÉ"><div class="wrap">
+  <span class="chip">En ARCKHÉ</span>
   <h2>Lo que puede sumar a lo que ya usamos</h2>
   <p class="sub">Hoy el avatar de Nei sale del estudio HeyGen y los clips de IA salen de Kling y de LTX local. Nada de lo siguiente se ha probado todavía en nuestro servidor.</p>
   <div class="tblwrap"><table class="tbl">
-    <tr><th>Función</th><th>Hoy en INEMA</th><th>LongCat-Video</th></tr>
+    <tr><th>Función</th><th>Hoy en ARCKHÉ</th><th>LongCat-Video</th></tr>
     <tr><td>Avatar hablante</td><td>Estudio HeyGen (suscripción)</td><td>Avatar 1.5 local: foto + audio, sin crédito por minuto</td></tr>
     <tr><td>Clip de IA</td><td>Kling (suscripción), LTX-2.3 local</td><td>Texto o imagen a video, 720p a 30 fps</td></tr>
     <tr><td>Video largo</td><td>Empalme de clips cortos</td><td>Continuación nativa por minutos</td></tr>
@@ -309,15 +309,15 @@
   <p class="sub">El espejo y esta guía están publicados; la prueba práctica aún no se ha hecho.</p>
   <div class="phase"><div class="tag">Piloto</div><div class="d"><strong>Instalar en el servidor con tope de memoria</strong><span>Entorno aislado, pesos en el disco de 8 TB, primero solo el Avatar 1.5 en int8.</span></div></div>
   <div class="phase"><div class="tag">Prueba</div><div class="d"><strong>Foto y audio de Nei</strong><span>El mismo audio en el Avatar 1.5 y en HeyGen: sincronía labial, identidad y tiempo de generación lado a lado.</span></div></div>
-  <div class="phase"><div class="tag">Versión INEMA</div><div class="d"><strong>Un repositorio solo de avatar</strong><span>Si la prueba aprueba, un proyecto nuestro ligero, solo con el avatar hablante, listo para el flujo de videos de INEMA.</span></div></div>
+  <div class="phase"><div class="tag">Versión ARCKHÉ</div><div class="d"><strong>Un repositorio solo de avatar</strong><span>Si la prueba aprueba, un proyecto nuestro ligero, solo con el avatar hablante, listo para el flujo de videos de ARCKHÉ.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">PyTorch</div><div class="pill">MIT</div>
-    <p style="margin-top:18px">LongCat-Video · creado por <a href="https://github.com/meituan-longcat/LongCat-Video">Meituan LongCat Team</a>, guía de INEMA ·
-      <a href="https://github.com/inematds/LongCat-Video">inematds/LongCat-Video</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">LongCat-Video · creado por <a href="https://github.com/meituan-longcat/LongCat-Video">Meituan LongCat Team</a>, guía de ARCKHÉ ·
+      <a href="https://github.com/linnoff88-dev/LongCat-Video">linnoff88-dev/LongCat-Video</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
