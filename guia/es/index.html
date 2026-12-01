@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LongCat-Video — video largo y avatar con IA abierta</title>
 <meta name="description" content="Guía de LongCat-Video, modelo abierto de Meituan (13,6B, licencia MIT): texto, imagen y continuación de video en 720p a 30 fps, videos de varios minutos y el LongCat-Video-Avatar 1.5, avatar hablante a partir de audio.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:960px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -118,7 +119,7 @@
     <a class="sec" href="#avatar">Avatar</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/LongCat-Video" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-LongCat-Video" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,10 +132,10 @@
       <p class="lead">Un texto, una imagen o un video tuyo se convierten en escenas en 720p a 30 fps. Y la versión Avatar hace hablar a una persona a partir de un audio.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/LongCat-Video" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-LongCat-Video" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner de LongCat-Video: video largo abierto — texto, imagen y avatar se convierten en video de minutos"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner de LongCat-Video: video largo abierto — texto, imagen y avatar se convierten en video de minutos"></figure>
   </div>
 </header>
 
@@ -147,7 +148,7 @@
   <span class="chip">Qué es</span>
   <h2>Un modelo, tres maneras de empezar el video</h2>
   <p class="sub">Projeto de <a href="https://github.com/meituan-longcat/LongCat-Video" target="_blank" rel="noopener">meituan-longcat/LongCat-Video</a> (licencia MIT en el código y en los pesos), espejado por ARCKHÉ con esta guía. Lanzado el 25/10/2025; la versión Avatar 1.5 salió el 21/05/2026.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Funciones de LongCat-Video: texto a video, imagen a video, continuación, avatar con audio, 720p a 30 fps y licencia MIT" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Funciones de LongCat-Video: texto a video, imagen a video, continuación, avatar con audio, 720p a 30 fps y licencia MIT" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧩 Todo en un solo modelo</h3><p>Texto a video, imagen a video y continuación de video salen del mismo modelo de 13,6 mil millones de parámetros. Cambia solo cuántos cuadros entregas al comienzo: ninguno, uno o varios.</p></div>
     <div class="card"><h3>⏱️ Hecho para video largo</h3><p>Fue entrenado continuando videos, así que empalma tramo tras tramo durante minutos sin que el color se desvanezca ni la imagen se degrade. Incluso se puede cambiar la instrucción en cada tramo.</p></div>
@@ -212,7 +213,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Clona y crea el entorno</h3>
     <p>Ajusta la versión de PyTorch a tu CUDA.</p>
-<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/LongCat-Video.git
+<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-LongCat-Video.git
 <span class="k">cd</span> LongCat-Video
 <span class="k">conda create</span> -n longcat-video python=3.10
 <span class="k">conda activate</span> longcat-video
@@ -316,7 +317,7 @@
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">PyTorch</div><div class="pill">MIT</div>
     <p style="margin-top:18px">LongCat-Video · creado por <a href="https://github.com/meituan-longcat/LongCat-Video">Meituan LongCat Team</a>, guía de ARCKHÉ ·
-      <a href="https://github.com/linnoff88-dev/LongCat-Video">linnoff88-dev/LongCat-Video</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-LongCat-Video">linnoff88-dev/LongCat-Video</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

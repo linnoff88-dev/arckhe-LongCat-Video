@@ -1,6 +1,6 @@
 # LongCat-Video
 
-[![LongCat-Video — open long video](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![LongCat-Video — open long video](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ LongCat-Video is an artificial intelligence model that creates videos, released 
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/en/**
 
 ## In a few lines
 
@@ -23,7 +23,7 @@ Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/g
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/LongCat-Video.git && cd LongCat-Video
+git clone https://github.com/linnoff88-dev/arckhe-LongCat-Video.git && cd LongCat-Video
 conda create -n longcat-video python=3.10 && conda activate longcat-video
 pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 pip install ninja psutil packaging flash_attn==2.7.4.post1
