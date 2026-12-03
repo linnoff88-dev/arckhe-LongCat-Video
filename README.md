@@ -1,6 +1,6 @@
 # LongCat-Video
 
-[![LongCat-Video — vídeo longo aberto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/)
+[![LongCat-Video — vídeo longo aberto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-longcat-video/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O LongCat-Video é um modelo de inteligência artificial que cria vídeos, publi
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-LongCat-Video/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-longcat-video/guia/**
 
 ## Em poucas linhas
 
@@ -23,7 +23,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 ## Início rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-LongCat-Video.git && cd LongCat-Video
+git clone https://github.com/linnoff88-dev/arckhe-longcat-video.git && cd LongCat-Video
 conda create -n longcat-video python=3.10 && conda activate longcat-video
 pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 pip install ninja psutil packaging flash_attn==2.7.4.post1
@@ -34,4 +34,4 @@ torchrun run_demo_text_to_video.py --checkpoint_dir=./weights/LongCat-Video --en
 
 ## Origem
 
-Espelho de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licença MIT), com guia do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-LongCat-Video). O README original está em [README.upstream.md](README.upstream.md). Relatórios técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) e [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).
+Espelho de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licença MIT), com guia do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-longcat-video). O README original está em [README.upstream.md](README.upstream.md). Relatórios técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) e [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).

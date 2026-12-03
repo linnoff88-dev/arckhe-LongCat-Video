@@ -8,14 +8,14 @@
 
 <div align="center" style="line-height: 1;">
   <img src='assets/longcat_video_title.svg' alt="LongCat-Video">
-  <a href='https://meituan-longcat.github.io/arckhe-LongCat-Video/'><img src='https://img.shields.io/badge/Project-Page-green'></a>
+  <a href='https://meituan-longcat.github.io/arckhe-longcat-video/'><img src='https://img.shields.io/badge/Project-Page-green'></a>
   <a href='https://arxiv.org/abs/2510.22200'><img src='https://img.shields.io/badge/Technique-Report-red'></a>
   <a href='https://huggingface.co/meituan-longcat/LongCat-Video'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue'></a>
 </div>
 <div align="center" style="line-height: 1;">
   <img src='assets/longcat_video_avatar_1.5_title.svg' alt="LongCat-Video-Avatar 1.5">
   <a href='https://meigen-ai.github.io/LongCat-Video-Avatar-1.5-Page/'><img src='https://img.shields.io/badge/Project-Page-green'></a>
-  <a href='https://github.com/meituan-longcat/arckhe-LongCat-Video/blob/main/assets/LongCat-Video-Avatar-1.5-Tech-Report.pdf'><img src='https://img.shields.io/badge/Technique-Report-red'></a>
+  <a href='https://github.com/meituan-longcat/arckhe-longcat-video/blob/main/assets/LongCat-Video-Avatar-1.5-Tech-Report.pdf'><img src='https://img.shields.io/badge/Technique-Report-red'></a>
   <a href='https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.5'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue'></a>
   <a href='https://www.modelscope.cn/models/meituan-longcat/LongCat-Video-Avatar-1.5'><img src='https://img.shields.io/badge/ModelScope-Model-purple'></a>
 </div>
@@ -89,7 +89,7 @@ pip install -r requirements_avatar.txt
 
 ```
 
-FlashAttention-2 is enabled in the model config by default; you can also change the model config ("./weights/arckhe-LongCat-Video/dit/config.json") to use FlashAttention-3 or xformers once installed.
+FlashAttention-2 is enabled in the model config by default; you can also change the model config ("./weights/arckhe-longcat-video/dit/config.json") to use FlashAttention-3 or xformers once installed.
 
 ### Model Download
 
