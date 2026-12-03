@@ -34,4 +34,4 @@ torchrun run_demo_text_to_video.py --checkpoint_dir=./weights/LongCat-Video --en
 
 ## Origen
 
-Espejo de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licencia MIT), con guía de [ARCKHÉ AI](https://ARCKHÉ AI). El README original está en [README.upstream.md](README.upstream.md). Informes técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) y [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).
+Espejo de [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) (Meituan LongCat Team, licencia MIT), con guía de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). El README original está en [README.upstream.md](README.upstream.md). Informes técnicos: [LongCat-Video (arXiv 2510.22200)](https://arxiv.org/abs/2510.22200) y [Avatar 1.5 (arXiv 2605.26486)](https://arxiv.org/abs/2605.26486).
