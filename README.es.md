@@ -1,6 +1,6 @@
 # LongCat-Video
 
-[![LongCat-Video — video largo abierto](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-longcat-video/guia/es/)
+[![LongCat-Video — video largo abierto](https://linnoff88-dev.github.io/arckhe-longcat-video/guia/)](https://linnoff88-dev.github.io/arckhe-longcat-video/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
